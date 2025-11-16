@@ -1,0 +1,58 @@
+# Summarization Model Training Configuration
+
+model:
+  name: "google/flan-t5-base"  # Can be: google/flan-t5-base, facebook/bart-large-cnn, t5-base
+  max_length: 512
+  architecture: "seq2seq"
+
+training:
+  batch_size: 8
+  learning_rate: 5e-5
+  epochs: 3
+  warmup_steps: 500
+  weight_decay: 0.01
+  gradient_accumulation_steps: 1
+  max_grad_norm: 1.0
+  logging_steps: 100
+  save_steps: 500
+  eval_steps: 500
+  save_total_limit: 3
+  seed: 42
+
+data:
+  max_source_length: 1024
+  max_target_length: 200
+  min_target_length: 50
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  preprocessing:
+    clean_text: true
+    remove_duplicates: true
+    min_content_length: 100
+    max_content_length: 5000
+
+generation:
+  num_beams: 4
+  length_penalty: 1.0
+  early_stopping: true
+  no_repeat_ngram_size: 3
+  temperature: 1.0
+  top_p: 0.9
+  top_k: 50
+
+optimization:
+  use_fp16: true
+  gradient_checkpointing: false
+  use_8bit: false
+  dataloader_num_workers: 4
+
+evaluation:
+  metrics: ["rouge", "bleu", "bertscore"]
+  batch_size: 16
+
+output:
+  checkpoint_dir: "checkpoints/summarizer"
+  best_model_dir: "models/best-summarizer"
+  logs_dir: "logs/summarizer"
+  tensorboard_dir: "runs/summarizer"

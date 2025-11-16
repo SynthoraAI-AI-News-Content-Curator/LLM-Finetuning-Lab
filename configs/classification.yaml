@@ -1,0 +1,26 @@
+# Article Classification Training Configuration
+
+model:
+  name: "bert-base-uncased"
+  num_labels: 15
+  max_length: 512
+  architecture: "classification"
+
+training:
+  batch_size: 16
+  learning_rate: 2e-5
+  epochs: 5
+  warmup_steps: 200
+  weight_decay: 0.01
+  seed: 42
+
+data:
+  max_length: 512
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  num_labels: 15
+
+output:
+  checkpoint_dir: "checkpoints/classifier"
+  best_model_dir: "models/best-classifier"

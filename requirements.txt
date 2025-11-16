@@ -1,0 +1,95 @@
+# Core ML/DL Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0
+accelerate>=0.24.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# Training & Optimization
+datasets>=2.14.0
+evaluate>=0.4.0
+wandb>=0.16.0
+tensorboard>=2.14.0
+optuna>=3.4.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# NLP Tools
+nltk>=3.8.0
+spacy>=3.7.0
+sentencepiece>=0.1.99
+rouge-score>=0.1.2
+bert-score>=0.3.13
+
+# API & Integration
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.4.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# MongoDB Integration
+pymongo>=4.5.0
+motor>=3.3.0
+
+# Vector Database
+pinecone-client>=2.2.0
+faiss-cpu>=1.7.4
+
+# Utilities
+tqdm>=4.66.0
+colorlog>=6.7.0
+pyyaml>=6.0.0
+python-json-logger>=2.0.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Code Quality
+black>=23.10.0
+flake8>=6.1.0
+isort>=5.12.0
+mypy>=1.6.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.4.0
+
+# LangChain Integration
+langchain>=0.1.0
+langchain-community>=0.0.10
+langgraph>=0.0.20
+
+# Cloud Storage
+boto3>=1.28.0  # AWS S3
+google-cloud-storage>=2.10.0  # Google Cloud Storage
+
+# Model Serving
+onnx>=1.15.0
+onnxruntime>=1.16.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.26.0
+ipywidgets>=8.1.0
+
+# Redis (for caching)
+redis>=5.0.0
+
+# Rate Limiting & Retry
+tenacity>=8.2.0
+
+# Environment Management
+python-decouple>=3.8
